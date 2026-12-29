@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة ua_generator للغة APL
 
 مكتبة ua_generator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ua_generator`.
